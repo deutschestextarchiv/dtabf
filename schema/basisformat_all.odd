@@ -373,7 +373,6 @@
                <elementSpec ident="bibl" module="core" mode="change">
                    <attList>
                        <attDef ident="default" mode="delete"/>
-                   		<attDef ident="ref" mode="delete"/>
                        <attDef ident="type" mode="change">
                            <valList type="closed" mode="replace">
                                <valItem ident="M"><desc>Monographie</desc></valItem>
