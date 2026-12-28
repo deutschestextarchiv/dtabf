@@ -119,7 +119,7 @@
     </pattern>
 
     <pattern id="facsInsideFirstPagebreak">
-        <rule context="tei:pb[1][not(preceding::tei:pb)]">
+        <rule context="tei:pb[1][not(preceding::tei:pb) and matches(@facs, '^#f')]">
             <assert test="@facs[matches(., '^#f0001$')]" role="ERROR">
                 [E0015] Value of @facs within first "pb" incorrect; expected value: #f0001. 
             </assert>
@@ -128,6 +128,10 @@
 
     <pattern id="facsInsidePagebreaks">
         <rule context="tei:pb[@facs]">
+            <assert test="matches(@facs, '^#|^https?://')" role="ERROR">
+                [E0016] The value of attribute @facs must be a URL or same document reference 
+                starting with 'http://' or 'https://' or '#'.
+            </assert>
             <assert test="if (matches(@facs, '^#f\d\d\d\d') and matches(preceding::tei:pb[1]/@facs, '^#f\d\d\d\d') and (preceding::tei:pb)) then xs:integer(substring(@facs, 3)) = preceding::tei:pb[1]/xs:integer(substring(@facs, 3)) +1 else 1" role="ERROR">
                 [E0014] Value of @facs within "pb" incorrect; @facs-values of "pb"-elements have 
                 to increase by 1 continually starting with #f0001.
@@ -199,9 +203,8 @@
 
     <pattern id="pbElement">
         <rule context="tei:pb">
-            <assert test="@facs[matches(., '#f[0-9]{4}')] and @facs[matches(., '^#f0*([1-9][0-9]*)$')]" role="ERROR">
-                [E0008] Wrong format of @facs-value in element "<name/>"; should be "#f" followed by 4 digits (0-9) starting with 
-                #f0001 and increasing by 1 continually. 
+            <assert test="not(//tei:pb[@facs]) or @facs" role="WARNING">
+                [E0008] If a pb element has a facs attribute, all pb elements in the document must have one.
             </assert>
         </rule>
     </pattern>

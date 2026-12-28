@@ -1209,7 +1209,7 @@
                </elementSpec>
                <elementSpec ident="pb" module="core" mode="change">
                    <attList>
-                       <attDef ident="facs" mode="change" usage="req"/>
+                       <attDef ident="facs" mode="change" usage="opt"/>
                        <attDef ident="type" mode="delete"/>
                        <attDef ident="subtype" mode="delete"/>
                        <attDef ident="ed" mode="delete"/>
