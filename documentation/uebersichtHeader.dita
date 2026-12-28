@@ -112,7 +112,7 @@
           <entry>Zitiertitel</entry>
           <entry><codeph>@type</codeph></entry>
           <entry>[<codeph>"DM"</codeph>, <codeph>"DS"</codeph>, <codeph>"J"</codeph>, <codeph>"JA"</codeph>, <codeph>"M"</codeph>,
-           <codeph>"MAN"</codeph>, <codeph>"MM"</codeph>, <codeph>"MMS"</codeph>, <codeph>"MS"</codeph>]</entry>
+              <codeph>"MAN"</codeph>, <codeph>"MM"</codeph>, <codeph>"MMS"</codeph>, <codeph>"MS"</codeph>, <codeph>"DOC"</codeph>]</entry>
           <entry><xref href="legende.dita#legende/fkh02">authorTitle</xref></entry>
       </row>
       <row>

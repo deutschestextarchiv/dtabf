@@ -384,6 +384,7 @@
                                <valItem ident="MMS"><desc>Teil einer mehrbändigen Monographie, die ihrerseits Teil einer Reihe ist</desc></valItem>
                                <valItem ident="MS"><desc>selbständiger Band einer Reihe</desc></valItem>
                                <valItem ident="MAN"><desc>handschriftliche Quelle/Manuskript</desc></valItem>
+                               <valItem ident="DOC"><desc>Dokument</desc></valItem>
                            </valList>
                        </attDef>
                        <attDef ident="subtype" mode="delete"/>

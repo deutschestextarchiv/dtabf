@@ -103,9 +103,22 @@
             <entry morerows="0" namest="col3" nameend="col3">Zeitschrift/Zeitung</entry>
             
           </row>
+                    <row>
+                        <entry namest="col1" nameend="col1">
+                            <codeph>"MAN"</codeph></entry>
+                        <entry namest="col2" nameend="col2">handwritten source / manuscript</entry>
+                        <entry namest="col3" nameend="col3">handschriftliche Quelle/Manuskript</entry>
+                    </row>
+                    <row>
+                        <entry namest="col1" nameend="col1">
+                            <codeph>"DOC"</codeph></entry>
+                        <entry namest="col2" nameend="col2">document</entry>
+                        <entry namest="col3" nameend="col3">Dokument</entry>
+                    </row>
         </tbody>
       </tgroup>
     </table>
+        <p>Werden für ein Projekt weitere Publikationstypen benötigt, können diese im Rahmen einer Anpassung des DTABf via ODD-Chaining spezifiziert werden.</p>
     <p>Zum Aufbau der bibliographischen Angabe innerhalb von <codeph>&lt;bibl&gt;</codeph> 
       s. Kap. <xref href="mdKtAufnahme.dita">Transkription der Kurztitelaufnahme</xref>
       
