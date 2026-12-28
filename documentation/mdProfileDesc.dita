@@ -36,5 +36,7 @@
     &lt;classCode scheme="[URL Klassifikation Textherkunft]"&gt;[Herkunft des DTA-Volltextes]&lt;/classCode&gt;
   &lt;/textClass&gt;
 &lt;/profileDesc&gt;</codeblock>
+      <p>Mit Version 1.3 des DTABf ist es möglich, neben der DTA-Klassifikation auch andere Text-Klassifikationen zu nutzen. Dafür können ein oder mehrere <codeph>term</codeph>-Elemente in <codeph>keywords</codeph> benutzt werden. Ein
+            <codeph>term</codeph>-Element sollte nicht nur Text beinhalten, sondern zusätzlich mit dem Attribut <codeph>@ref</codeph> und einer URI auf ein allgemeingültiges Vokabular (GND o.ä.) verweisen, um die Interoperabilität sicherzustellen.</p>
   </body>
 </topic>

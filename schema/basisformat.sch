@@ -279,6 +279,14 @@
 			</rule>
 		</pattern>
 
+    <pattern id="termRef">
+        <rule context="tei:term">
+            <assert test="exists(@ref) and matches(@ref, '^#|^https?://')" role="WARNING">
+                [E0039] It is recommended that the `term` element include an `@ref` attribute that refers to the term in a universally recognised vocabulary (GND, etc.) using a URI.
+            </assert>
+        </rule>
+    </pattern>
+
     <pattern id="targetAttribute">
         <rule context="tei:*[@target]">
             <assert test="matches(@target, '^#|^https?://')" role="ERROR">

@@ -68,8 +68,8 @@
                 Deutsches Textarchiv (The German Text Archive).</p>
             <schemaSpec ident="basisformat" docLang="en" prefix="tei_" start="TEI" xml:lang="en" source="https://tei-c.org/Vault/P5/4.11.0/xml/tei/odd/p5subset.xml">
                 <!-- required modules -->
-                <moduleRef key="core" include="abbr add addrLine address author bibl biblScope cb choice cit corr date del editor email expan foreign gap head hi item l lb lg list listBibl measure milestone name note orig p pb pubPlace publisher q quote ref reg resp respStmt sic sp speaker stage title unclear"/>
-            	<moduleRef key="header" include="abstract availability biblFull classCode correspDesc correspAction correspContext edition editionStmt editorialDecl encodingDesc extent fileDesc handNote idno langUsage language licence notesStmt profileDesc publicationStmt rendition seriesStmt sourceDesc tagsDecl teiHeader textClass titleStmt"/>
+                <moduleRef key="core" include="abbr add addrLine address author bibl biblScope cb choice cit corr date del editor email expan foreign gap head hi item l lb lg list listBibl measure milestone name note orig p pb pubPlace publisher q quote ref reg resp respStmt sic sp speaker stage term title unclear"/>
+            	<moduleRef key="header" include="abstract availability biblFull classCode correspDesc correspAction correspContext edition editionStmt editorialDecl encodingDesc extent fileDesc handNote idno keywords langUsage language licence notesStmt profileDesc publicationStmt rendition seriesStmt sourceDesc tagsDecl teiHeader textClass titleStmt"/>
                 <moduleRef key="tei"/>
                 <moduleRef key="textstructure" include="TEI argument back body byline closer dateline div docAuthor docDate docEdition docImprint docTitle epigraph floatingText front imprimatur opener postscript salute signed text titlePage titlePart trailer"/>
                 <!-- optional modules -->
@@ -949,6 +949,14 @@
                        <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
+               <elementSpec ident="keywords" module="header" mode="replace">
+                   <content>
+                       <sequence>
+                           <elementRef key="term" minOccurs="1"
+                               maxOccurs="unbounded"/>
+                       </sequence>
+                   </content>
+               </elementSpec>
                <elementSpec ident="l" module="core" mode="change">
                    <attList>
                        <attDef ident="part" mode="delete"/>
@@ -1554,6 +1562,14 @@
                        <attDef ident="resp" mode="delete"/>
                        <attDef ident="type" mode="delete"/>
                    </attList>
+               </elementSpec>
+               <elementSpec ident="term" module="core" mode="change">
+                   <classes mode="replace">
+                       <memberOf key="att.canonical"/>
+                   </classes>
+                   <content>
+                       <textNode/>
+                   </content>
                </elementSpec>
                <elementSpec ident="text" module="textstructure" mode="change">
                    <!--<constraintSpec scheme="isoschematron" ident="bla">
