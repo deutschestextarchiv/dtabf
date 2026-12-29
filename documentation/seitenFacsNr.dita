@@ -44,7 +44,7 @@
       </fig>
     </example>
       <section>
-          <title>Verknpüfung von Digitalisaten im DTA-Korpus</title>
+          <title>Verknüpfung von Digitalisaten im DTA-Korpus</title>
           <p>Im DTA-Korpus werden die zugehörigen Bilddigitalisate über die Bildnummerierung in 
               <codeph>pb/@facs</codeph> referenziert. Die Bildnummer wird im DTA-Korpus nach dem Muster 
               <codeph>#f0001</codeph> vergeben, beginnend bei <codeph>0001</codeph>, stetig hochzählend 
@@ -52,13 +52,13 @@
           <p>Mit Hilfe der Bildnummer und Angaben aus dem TEI-Header kann auch die URL zum Bilddigitalisat 
               im DTA gebildet werden:</p>
           <codeblock>
-              https://media.dwds.de/dta/images/[Angabe aus tei:idno[@type='DTADirName']]/[Angabe aus //tei:idno[@type='DTADirName']]_[Bildnummer ohne #f]_160px.jpg
+              https://www.deutschestextarchiv.de/media/images/[Angabe aus tei:idno[@type='DTADirName']]/[Angabe aus //tei:idno[@type='DTADirName']]_[Bildnummer ohne #f]_160px.jpg
           </codeblock>
           <p>Anstelle von <codeph>160px</codeph> sind auch folgende Werte möglich: <codeph>250px</codeph>, 
               <codeph>400px</codeph>, <codeph>800px</codeph>, <codeph>1600px</codeph>.</p>
       </section>
       <section>
-          <title>Verknüpfungen von Digitalisaten außerhalb des DTA-Korpus</title>
+          <title>Verknüpfung von Digitalisaten außerhalb des DTA-Korpus</title>
           <p>Seit der Version 1.3 des DTABf können in <codeph>pb/@facs</codeph> nicht nur Bildnummerierungen 
               nach dem DTA-Muster notiert werden, sondern auch vollständige URLs zum Bilddigitalisat für 
               die jeweilige Seite. Dadurch können auch externe Projekte bei Nutzung des DTABf 
