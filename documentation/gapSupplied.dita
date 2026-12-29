@@ -121,6 +121,14 @@
                   </entry>
                   <entry namest="col2" nameend="col2">als für das Korpus unwichtig eingestufter Text</entry>
                </row>
+                    <row>
+                        <entry namest="col1" nameend="col1"><codeph>legal</codeph></entry>
+                        <entry namest="col2" nameend="col2">rechtliche Gründe (Copyright, Datenschutz etc.)</entry>
+                    </row>
+                    <row>
+                        <entry namest="col1" nameend="col1"><codeph>covered</codeph></entry>
+                        <entry namest="col2" nameend="col2">Manuskript: überschrieben</entry>
+                    </row>
             </tbody>
          </tgroup>
       </table>
