@@ -81,7 +81,6 @@
                 <moduleRef key="namesdates" include="addName country forename genName nameLink orgName persName placeName roleName surname"/>
                 <moduleRef key="textcrit" include=""/><!-- @include remains empty because we only want to select attributes from that class (not elements) -->
                 <moduleRef key="transcr" include="fw metamark space subst supplied"/>
-                
             		<classSpec ident="att.ascribed.directed" module="tei" mode="change" type="atts">
             			<!-- includes att.ascribe with @who -->
             			<attList>
@@ -300,14 +299,11 @@
                     </attList>
                 </classSpec>
             	<!-- att.written with @hand is included for basisformat_ms -->
-                
-                
                 <elementSpec ident="abbr" module="core" mode="change">
                    <attList>
                        <attDef ident="type" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
                        <attDef ident="n" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                     </attList>
@@ -318,7 +314,6 @@
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="add" module="core" mode="change">
@@ -345,7 +340,6 @@
                        <attDef ident="cert" mode="delete"/>
                        <attDef ident="type" mode="delete"/>
                        <attDef ident="subtype" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="argument" module="textstructure" mode="change">
@@ -354,7 +348,6 @@
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="back" module="textstructure" mode="change">
@@ -367,7 +360,6 @@
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="bibl" module="core" mode="change">
@@ -393,7 +385,6 @@
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                     </attList>
                </elementSpec>
                <elementSpec ident="body" module="textstructure" mode="change">
@@ -405,7 +396,6 @@
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="byline" module="textstructure" mode="change">
@@ -414,7 +404,6 @@
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="castGroup" module="drama" mode="change">
@@ -423,7 +412,6 @@
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="castItem" module="drama" mode="change">
@@ -433,7 +421,6 @@
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="castList" module="drama" mode="change">
@@ -442,7 +429,6 @@
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="cb" module="core" mode="change">
@@ -463,7 +449,6 @@
                        <attDef ident="rendition" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="cell" module="figures" mode="change">
@@ -486,7 +471,6 @@
                            </datatype>
                        </attDef>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                    </attList>
                </elementSpec>
@@ -496,7 +480,6 @@
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="rendition" mode="delete"/>
                        <attDef ident="xml:lang" mode="delete"/>
@@ -511,7 +494,6 @@
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                     </attList>
                </elementSpec>
                <elementSpec ident="closer" module="textstructure" mode="change">
@@ -520,7 +502,6 @@
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                        <attDef ident="hand" mode="delete"/>
                    </attList>
                </elementSpec>
@@ -568,7 +549,6 @@
                        <attDef ident="extent" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    			<attDef ident="ref" mode="delete"/>
                    </attList>
                </elementSpec>
@@ -578,7 +558,6 @@
                    		<attDef ident="cert" mode="delete"/>
                        <attDef ident="facs" mode="delete"/>
 	                   	<attDef ident="hand" mode="delete"/>
-	                   	<attDef ident="resp" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                    </attList>
                </elementSpec>
@@ -603,7 +582,6 @@
                        <attDef ident="subtype" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
                    		<attDef ident="place" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="div" module="textstructure" mode="change">
@@ -618,7 +596,6 @@
 	                   	</attDef>
 	                   	<attDef ident="org" mode="delete"/>
                    		<attDef ident="place" mode="delete"/>
-	                   	<attDef ident="resp" mode="delete"/>
 	                   	<attDef ident="sameAs" mode="delete"/>
                        <attDef ident="type" mode="change">
                            <valList type="closed" mode="replace">
@@ -700,7 +677,6 @@
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="docDate" module="textstructure" mode="change">
@@ -709,7 +685,6 @@
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="docEdition" module="textstructure" mode="change">
@@ -718,7 +693,6 @@
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="docImprint" module="textstructure" mode="change">
@@ -727,7 +701,6 @@
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="docTitle" module="textstructure" mode="change">
@@ -738,7 +711,6 @@
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="epigraph" module="textstructure" mode="change">
@@ -747,7 +719,6 @@
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="expan" module="core" mode="change">
@@ -778,7 +749,6 @@
                        <attDef ident="xml:lang" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="floatingText" module="textstructure" mode="change">
@@ -790,7 +760,6 @@
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="foreign" module="core" mode="change">
@@ -800,7 +769,6 @@
                        <attDef ident="xml:lang" mode="change" usage="req"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="formula" module="figures" mode="change">
@@ -815,7 +783,6 @@
                        <attDef ident="xml:lang" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="front" module="textstructure" mode="change">
@@ -827,7 +794,6 @@
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="fw" module="transcr" mode="change">
@@ -856,7 +822,6 @@
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="gap" module="core" mode="change">
@@ -894,7 +859,6 @@
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="xml:lang" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                    </attList>
                </elementSpec>
@@ -911,7 +875,6 @@
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                        <attDef ident="hand" mode="delete"/>
                    </attList>
                </elementSpec>
@@ -927,7 +890,6 @@
                        <attDef ident="rendition" mode="change" usage="req"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="imprimatur" module="textstructure" mode="change">
@@ -936,7 +898,6 @@
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="item" module="core" mode="change">
@@ -946,7 +907,6 @@
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="keywords" module="header" mode="replace">
@@ -967,7 +927,6 @@
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="lb" module="core" mode="change">
@@ -987,7 +946,6 @@
                        <attDef ident="xml:id" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="lg" module="core" mode="change">
@@ -1010,7 +968,6 @@
                            </valList>
                        </attDef>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="list" module="core" mode="change">
@@ -1021,7 +978,6 @@
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="listBibl" module="core" mode="change">
@@ -1034,7 +990,6 @@
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="metamark" module="transcr" mode="change">
@@ -1062,7 +1017,6 @@
                            </valList>
                        </attDef>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="milestone" module="core" mode="change">
@@ -1095,7 +1049,6 @@
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="name" module="core" mode="change">
@@ -1125,8 +1078,6 @@
                        <attDef ident="target" mode="delete"/>
                        <attDef ident="evaluate" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <!--<attDef ident="resp" mode="delete"/>-->
-                       <!--<attDef ident="hand" mode="delete"/>-->
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="type" mode="change" usage="opt">
                            <valList type="closed" mode="replace">
@@ -1160,7 +1111,6 @@
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                        <attDef ident="hand" mode="delete"/>
                    </attList>
                </elementSpec>
@@ -1190,7 +1140,6 @@
                <elementSpec ident="orig" module="core" mode="change">
                    <attList>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                        <attDef ident="n" mode="delete"/>
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
@@ -1203,7 +1152,6 @@
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="part" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                        <attDef ident="hand" mode="delete"/>
                    </attList>
                </elementSpec>
@@ -1220,7 +1168,6 @@
                        <attDef ident="xml:lang" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="persName" module="namesdates" mode="change">
@@ -1262,7 +1209,6 @@
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
                        <attDef ident="n" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    	<attDef ident="sameAs" mode="delete"/>
                        <attDef ident="place" mode="change" usage="opt">
                            <desc>describes where the postscript was placed, if not within the normal text flow</desc>
@@ -1282,7 +1228,6 @@
 	                   	<attDef ident="n" mode="delete"/>
                        <attDef ident="nymRef" mode="delete"/>
                        <attDef ident="ref" mode="delete"/>
-	                   	<attDef ident="resp" mode="delete"/>
 	                   	<attDef ident="role" mode="delete"/>
 	                     <attDef ident="sameAs" mode="delete"/>
                    </attList>
@@ -1295,7 +1240,6 @@
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="type" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="quote" module="core" mode="change">
@@ -1311,7 +1255,6 @@
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="ref" module="core" mode="change">
@@ -1335,7 +1278,6 @@
                        </attDef>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="reg" module="core" mode="change">
@@ -1350,7 +1292,6 @@
                        <attDef ident="extent" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <!--<attDef ident="resp" mode="delete"/>-->
                    </attList>
                </elementSpec>
                 <elementSpec ident="role" module="drama" mode="change">
@@ -1359,7 +1300,6 @@
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    		 <attDef ident="gender" mode="delete"/>
                    </attList>
                </elementSpec>
@@ -1369,10 +1309,8 @@
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
-               
                <elementSpec ident="row" module="figures" mode="change">
                    <attList>
                        <attDef ident="role" mode="delete"/>
@@ -1382,7 +1320,6 @@
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="stage" module="core" mode="change">
@@ -1394,7 +1331,6 @@
                        <attDef ident="place" mode="delete"/>
                        <attDef ident="who" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="salute" module="textstructure" mode="change">
@@ -1403,7 +1339,6 @@
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                        <attDef ident="hand" mode="delete"/>
                    </attList>
                </elementSpec>
@@ -1411,7 +1346,6 @@
                    <attList>
                        <attDef ident="n" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                    </attList>
@@ -1422,7 +1356,6 @@
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="sp" module="core" mode="change">
@@ -1432,7 +1365,6 @@
                    		<attDef ident="place" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="space" module="transcr" mode="change">
@@ -1456,7 +1388,6 @@
                            </datatype>
                        </attDef>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                        <attDef ident="extent" mode="delete"/>
                        <attDef ident="n" mode="delete"/>
                        <attDef ident="xml:lang" mode="delete"/>
@@ -1479,7 +1410,6 @@
                        <attDef ident="facs" mode="delete"/>
                    		<attDef ident="n" mode="delete"/>
                        <attDef ident="place" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    		<attDef ident="sameAs" mode="delete"/>
                    </attList>
                </elementSpec>
@@ -1493,7 +1423,6 @@
                        <attDef ident="subtype" mode="delete"/>
                        <attDef ident="who" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="subst" module="transcr" mode="change">
@@ -1507,7 +1436,6 @@
 	                   	<attDef ident="place" mode="delete"/>  
 	                   	<attDef ident="rend" mode="delete"/>
                        <attDef ident="rendition" mode="delete"/>
-                   		<attDef ident="resp" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="unit" mode="delete"/>
                    		<attDef ident="xml:lang" mode="delete"/>
@@ -1537,7 +1465,6 @@
                        <attDef ident="n" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                        <attDef ident="type" mode="delete"/>
                    </attList>
                </elementSpec>
@@ -1559,7 +1486,6 @@
                        </attDef>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                        <attDef ident="type" mode="delete"/>
                    </attList>
                </elementSpec>
@@ -1588,7 +1514,6 @@
                        <attDef ident="xml:lang" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                        <attDef ident="hand" mode="delete"/>
                        <attDef ident="prev" mode="delete"/>
                        <attDef ident="next" mode="delete"/>
@@ -1610,7 +1535,6 @@
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="titlePart" module="textstructure" mode="change">
@@ -1634,7 +1558,6 @@
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="trailer" module="textstructure" mode="change">
@@ -1645,7 +1568,6 @@
                        <attDef ident="subtype" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    			<attDef ident="place" mode="delete"/>
                    </attList>
                </elementSpec>
@@ -1674,7 +1596,6 @@
                        <attDef ident="agent" mode="delete"/> 
                    </attList>
                </elementSpec>
-               
                <!-- Header-Elemente: -->
             	 <elementSpec ident="abstract" module="core" mode="change">
                     <attList>
@@ -1687,7 +1608,6 @@
                         <attDef ident="prev" mode="delete"/>
                         <attDef ident="next" mode="delete"/>
                         <attDef ident="facs" mode="delete"/>
-                        <attDef ident="resp" mode="delete"/>
                         <attDef ident="cert" mode="delete"/>
                     </attList>
                </elementSpec>
@@ -1708,7 +1628,6 @@
                        <attDef ident="full" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="address" module="core" mode="change">
@@ -1724,7 +1643,6 @@
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="addrLine" module="core" mode="change">
@@ -1740,7 +1658,6 @@
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="author" module="core" mode="change">
@@ -1755,7 +1672,6 @@
                        <attDef ident="ref" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="rendition" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                        <attDef ident="role" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                    		<attDef ident="when" mode="delete"/>
@@ -1774,7 +1690,6 @@
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                        <attDef ident="status" mode="delete"/>
                    </attList>
                </elementSpec>
@@ -1792,7 +1707,6 @@
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="biblScope" module="core" mode="change">
@@ -1817,7 +1731,6 @@
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
             	 <elementSpec ident="channel" module="corpus" mode="change">
@@ -1832,7 +1745,6 @@
                         <attDef ident="prev" mode="delete"/>
                         <attDef ident="facs" mode="delete"/>
                         <attDef ident="cert" mode="delete"/>
-                        <attDef ident="resp" mode="delete"/>
                         <attDef ident="sameAs" mode="delete"/>
                         <attDef ident="mode" mode="change" usage="req">
                             <valList type="closed" mode="replace">
@@ -1865,7 +1777,6 @@
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
             	<elementSpec ident="correspAction" module="header" mode="change">
@@ -1878,7 +1789,6 @@
             			<attDef ident="prev" mode="delete"/>
             			<attDef ident="rend" mode="delete"/>
             			<attDef ident="rendition" mode="delete"/>
-            			<attDef ident="resp" mode="delete"/>
             			<attDef ident="sameAs" mode="delete"/>
             			<attDef ident="type" mode="delete"/>
             		</attList>
@@ -1893,7 +1803,6 @@
             			<attDef ident="prev" mode="delete"/>
             			<attDef ident="rend" mode="delete"/>
             			<attDef ident="rendition" mode="delete"/>
-            			<attDef ident="resp" mode="delete"/>
             			<attDef ident="sameAs" mode="delete"/>
             			<attDef ident="type" mode="delete"/>
             		</attList>
@@ -1908,7 +1817,6 @@
             			<attDef ident="prev" mode="delete"/>
             			<attDef ident="rend" mode="delete"/>
             			<attDef ident="rendition" mode="delete"/>
-            			<attDef ident="resp" mode="delete"/>
             			<attDef ident="sameAs" mode="delete"/>
             			<attDef ident="type" mode="delete"/>
             		</attList>
@@ -1934,7 +1842,6 @@
                        <attDef ident="when" mode="delete"/>
                        <attDef ident="prev" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="edition" module="header" mode="change">
@@ -1954,7 +1861,6 @@
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="editionStmt" module="header" mode="change">
@@ -1970,7 +1876,6 @@
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="editor" module="core" mode="change">
@@ -1997,7 +1902,6 @@
 												<attDef ident="ref" mode="delete"/>
 												<attDef ident="rend" mode="delete"/>
 												<attDef ident="rendition" mode="delete"/>
-												<attDef ident="resp" mode="delete"/>
 												<attDef ident="sameAs" mode="delete"/>
 												<attDef ident="xml:id" mode="delete"/>
 												<attDef ident="xml:lang" mode="delete"/>
@@ -2017,7 +1921,6 @@
                        <attDef ident="prev" mode="delete"/>
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="email" module="core" mode="change">
@@ -2033,7 +1936,6 @@
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="encodingDesc" module="header" mode="change">
@@ -2049,7 +1951,6 @@
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="extent" module="header" mode="change">
@@ -2065,7 +1966,6 @@
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="fileDesc" module="header" mode="change">
@@ -2081,7 +1981,6 @@
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="forename" module="namesdates" mode="change">
@@ -2101,7 +2000,6 @@
                        <attDef ident="full" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="genName" module="namesdates" mode="change">
@@ -2121,7 +2019,6 @@
                        <attDef ident="full" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="idno" module="header" mode="change">
@@ -2159,7 +2056,6 @@
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="handDesc" module="msdescription" mode="change">
@@ -2176,7 +2072,6 @@
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="hands" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="handNote" module="header" mode="change">
@@ -2191,7 +2086,6 @@
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="language" module="header" mode="change">
@@ -2208,7 +2102,6 @@
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="langUsage" module="header" mode="change">
@@ -2225,7 +2118,6 @@
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="licence" module="header" mode="change">
@@ -2243,7 +2135,6 @@
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="measure" module="textstructure" mode="change">
@@ -2270,7 +2161,6 @@
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="msDesc" module="msdescription" mode="change">
@@ -2286,7 +2176,6 @@
                        <attDef ident="type" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="msIdentifier" module="msdescription" mode="change">
@@ -2302,7 +2191,6 @@
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="nameLink" module="namesdates" mode="change">
@@ -2320,7 +2208,6 @@
                        <attDef ident="full" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="notesStmt" module="msdescription" mode="change">
@@ -2336,7 +2223,6 @@
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="physDesc" module="msdescription" mode="change">
@@ -2352,7 +2238,6 @@
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="profileDesc" module="header" mode="change">
@@ -2368,7 +2253,6 @@
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="publisher" module="core" mode="change">
@@ -2383,13 +2267,11 @@
                        </attDef>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                        <attDef ident="prev" mode="delete"/>
                        <attDef ident="next" mode="delete"/>
                    		 <attDef ident="key" mode="delete"/>
                    </attList>
                </elementSpec>
-               
                <elementSpec ident="publicationStmt" module="header" mode="change">
                    <attList>
                        <attDef ident="corresp" mode="delete"/>
@@ -2403,7 +2285,6 @@
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="rendition" module="header" mode="change">
@@ -2424,7 +2305,6 @@
                        </attDef>
                        <attDef ident="schemeVersion" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                        <attDef ident="scope" mode="delete"/>
                    </attList>
                </elementSpec>
@@ -2443,10 +2323,8 @@
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
-               
                <elementSpec ident="resp" module="core" mode="change">
                    <attList>
                        <attDef ident="xml:id" mode="delete"/>
@@ -2463,7 +2341,6 @@
                        <attDef ident="ref" mode="delete"/>
                        <attDef ident="when" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="respStmt" module="core" mode="change">
@@ -2477,7 +2354,6 @@
                        <attDef ident="prev" mode="delete"/>
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="roleName" module="namesdates" mode="change">
@@ -2497,7 +2373,6 @@
                        <attDef ident="full" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="seriesStmt" module="header" mode="change">
@@ -2513,7 +2388,6 @@
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="sourceDesc" module="header" mode="change">
@@ -2529,7 +2403,6 @@
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="surname" module="namesdates" mode="change">
@@ -2549,7 +2422,6 @@
                        <attDef ident="full" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="tagsDecl" module="header" mode="change">
@@ -2565,7 +2437,6 @@
                        <attDef ident="prev" mode="delete"/>
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                        <attDef ident="partial" mode="delete"/>
                    </attList>
                </elementSpec>
@@ -2583,7 +2454,6 @@
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
             	 <elementSpec ident="textDesc" module="corpus" mode="change">
@@ -2599,7 +2469,6 @@
                         <attDef ident="next" mode="delete"/>
                         <attDef ident="facs" mode="delete"/>
                         <attDef ident="cert" mode="delete"/>
-                        <attDef ident="resp" mode="delete"/>
                     </attList>
                 </elementSpec>
                <elementSpec ident="teiHeader" module="header" mode="change">
@@ -2615,7 +2484,6 @@
                        <attDef ident="change" mode="delete"/>
                        <attDef ident="type" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                    </attList>
@@ -2649,7 +2517,6 @@
                        <attDef ident="xml:lang" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                        <attDef ident="corresp" mode="delete"/>
                        <attDef ident="next" mode="delete"/>
                        <attDef ident="prev" mode="delete"/>
@@ -2672,7 +2539,6 @@
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
                <elementSpec ident="typeDesc" module="msdescription" mode="change">
@@ -2688,7 +2554,6 @@
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="resp" mode="delete"/>
                    </attList>
                </elementSpec>
             </schemaSpec>

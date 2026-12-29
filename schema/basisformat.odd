@@ -110,16 +110,6 @@
                         </attDef>
                      </attList>
                 </elementSpec>
-                <elementSpec ident="corr" module="core" mode="change">
-                   <attList>
-                       <attDef ident="resp" mode="delete"/>
-                   </attList>
-               </elementSpec>
-                <elementSpec ident="expan" module="core" mode="change">
-                   <attList>
-                       <attDef ident="resp" mode="delete"/>
-                    </attList>
-               </elementSpec>
                 <elementSpec ident="figure" module="figures" mode="change">
                     <attList>
                         <attDef ident="type" mode="change">
@@ -159,36 +149,6 @@
                             </valList>
                         </attDef>
                         <attDef ident="hand" mode="delete"/>
-                    </attList>
-                </elementSpec>
-                <elementSpec ident="name" module="core" mode="change">
-                   <attList>
-                       <attDef ident="resp" mode="delete"/>
-                    </attList>
-               </elementSpec>
-                <elementSpec ident="orgName" module="namesdates" mode="change">
-                   <attList>
-                       <attDef ident="resp" mode="delete"/>
-                    </attList>
-               </elementSpec>
-                <elementSpec ident="persName" module="namesdates" mode="change">
-                   <attList>
-                       <attDef ident="resp" mode="delete"/>
-                    </attList>
-               </elementSpec>
-                <elementSpec ident="placeName" module="namesdates" mode="change">
-                   <attList>
-                       <attDef ident="resp" mode="delete"/>
-                    </attList>
-               </elementSpec>
-                <elementSpec ident="reg" module="core" mode="change">
-                   <attList>
-                       <attDef ident="resp" mode="delete"/>
-                   </attList>
-               </elementSpec>
-                <elementSpec ident="supplied" module="transcr" mode="change">
-                    <attList>
-                        <attDef ident="resp" mode="delete"/>
                     </attList>
                 </elementSpec>
                 <elementSpec ident="space" module="transcr" mode="change">
