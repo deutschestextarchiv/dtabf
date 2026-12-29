@@ -33,6 +33,9 @@
     	<li><codeph>"EPN"</codeph>: EPN (Exemplar-Produktionsnummer) der der Textdigitalisierung zugrundeliegenden Quelle.</li>
     	<li><codeph>"URLIIIF"</codeph>: URL des IIIF-Manifests der der Textdigitalisierung zugrundeliegenden Bilddateien.</li>
     	<li><codeph>"VD"</codeph>: VD-Nummer der der Textdigitalisierung zugrundeliegenden Quelle.</li>
+        <li><codeph>"Handle"</codeph>: Handle-PID der Textdigitalisierung zugrundeliegenden Quelle.</li>
+        <li><codeph>"ISBN"</codeph>: ISBN der Textdigitalisierung zugrundeliegenden Quelle.</li>
+        <li><codeph>"ISBN"</codeph>: ISSN der Textdigitalisierung zugrundeliegenden Quelle.</li>
     </ul>
     <note type="attention">Als Adressen zur Identifikation der Quelle sollten Persistente Identifier (PIDs) verwendet werden, 
       um zu gewährleisten, dass die Quelle langfristig über die angegebene Adresse erreichbar ist.
