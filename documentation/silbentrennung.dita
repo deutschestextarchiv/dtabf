@@ -7,5 +7,18 @@
             <note type="notice"><i><b>Abweichende Regelung Phase 1:</b> Eine Ausnahme bilden die durch OCR erfassten Texte, in welchen
               zwischen dem bedingten Trennstrich (<codeph>&amp;#x00AC;</codeph>) und dem Bindestrich
                 (<codeph>&amp;#x002D;</codeph>) unterschieden wird. </i></note>
+             <section>
+                 <title>Silbentrennungen optional gestalten</title>
+                 <p>Möchte ein Projekt das DTABf nutzen und gleichzeitig eine Lesefassung seiner Texte anbieten, kann es Zeilenumbrüche (<codeph>lb</codeph>), die sich in
+                 einem Wort befinden, mit dem Attribut <codeph>@break="no"</codeph> markieren. Wenn es in einem Text überhaupt eingesetzt wird, 
+                 ist es dann konsequent einzusetzen (nicht sporadisch), um Ambiguitäten zu vermeiden.</p>
+                 <p>Für Trenn-/Bindestrich sollten jeweils die entsprechenden Unicode-Entitäten verwendet werden:
+                     <ul>
+                         <li><codeph>U+002D (HYPHEN-MINUS)</codeph> für "harten" Trennstrich: <codeph>Lotto-&lt;lb break="no"/&gt;Annahmestelle</codeph></li>
+                         <li><codeph>U+2011 (NON-BREAKING HYPHEN)</codeph> für "weichen" Trennstrich: <codeph>bös­‑&lt;lb break="no"/&gt;artigen</codeph></li>
+                         <li><codeph>U+2013 (EN DASH)</codeph> für Bis-Strich/Bindestrich: <codeph>2020–&lt;lb break="no"/&gt;2021</codeph></li>
+                     </ul>
+                 </p>                 
+             </section>
          </body>
       </topic>

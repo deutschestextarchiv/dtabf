@@ -964,7 +964,11 @@
                        <attDef ident="subtype" mode="delete"/>
                        <attDef ident="ed" mode="delete"/>
                        <attDef ident="spanTo" mode="delete"/>
-                       <attDef ident="break" mode="delete"/>
+                       <attDef ident="break" mode="replace">
+                           <valList>
+                               <valItem ident="no"><desc>Der Zeilenumbruch befindet sich in einem Wort, das dadurch nicht getrennt wird.</desc></valItem>
+                           </valList>
+                       </attDef>
                        <attDef ident="xml:lang" mode="delete"/>
                        <attDef ident="rendition" mode="delete"/>
                        <attDef ident="facs" mode="delete"/>
