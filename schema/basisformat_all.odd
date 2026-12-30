@@ -1098,7 +1098,8 @@
                                <valItem ident="right"><desc>Marginalie rechts</desc></valItem>
                                <valItem ident="foot"><desc>Fußnote</desc></valItem>
                                <valItem ident="end"><desc>Endnote</desc></valItem>
-                               <valItem ident="mInline"><desc>Manuskripte: Anmerkung innerhalb der Zeile</desc></valItem>
+                               <valItem ident="mInline"><desc>Manuskripte: Anmerkung innerhalb der Zeile (Achtung: Seit Version 1.3 veraltet, wird mit Version 2.0 entfernt!)</desc></valItem>
+                               <valItem ident="inline"><desc>Anmerkung innerhalb der Zeile</desc></valItem>
                                <valItem ident="mTop"><desc>Manuskripte: am oberen Rand</desc></valItem>
                                <valItem ident="mBottom"><desc>Manuskripte: am unteren Rand</desc></valItem>
                            </valList>

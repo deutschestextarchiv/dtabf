@@ -24,6 +24,10 @@
           <entry>Anmerkung am unteren Rand</entry>
         </row>
         <row>
+            <entry><tt>mInline</tt></entry>
+            <entry>Manuskripte: Anmerkung innerhalb der Zeile (Achtung: Seit Version 1.3 veraltet, wird mit Version 2.0 entfernt!)</entry>
+        </row>
+        <row>
           <entry><tt>inline</tt></entry>
           <entry>Anmerkung innerhalb der Zeile</entry>
         </row></tbody></tgroup>
