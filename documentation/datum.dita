@@ -96,5 +96,14 @@ versagt.&lt;/p&gt;&lt;lb/&gt;
       </example>
     <note type="tip">Für weitere Verwendungsbeispiele s. auch die Dokumentationen zu 
     <xref href="brAllg.dita">Briefen</xref>.</note>
+      <section>
+          <title>Maschinenlesbare Datumsangaben</title>
+          <p>Mit DTABf Version 1.3 können mit <codeph>date</codeph> kodierte Datumsangaben im Text zusätzlich auch maschinenlesbar gemacht werden. Dafür können die Attribute <codeph>@when</codeph>,
+                    <codeph>@from</codeph>, <codeph>@to</codeph>, <codeph>@notBefore</codeph> und <codeph>@notAfter</codeph> genutzt werden. Die Angabe des Datums in diesen Attributen wird <xref
+                    href="https://tei-c.org/release/doc/tei-p5-doc/en/html/ref-att.datable.w3c.html" format="html" scope="external">gemäß den TEI-Richtlinien</xref> vorgenommen, also z.B.
+                    <codeph>1787</codeph>, <codeph>1792-07</codeph>, <codeph>1866-07-26</codeph>. Außerdem kann im Attribut <codeph>@calendar</codeph> notiert werden, welchen Kalender die im Text
+                befindliche Datumsangabe nutzt (siehe <xref href="https://tei-c.org/release/doc/tei-p5-doc/en/html/ref-att.calendarSystem.html" format="html" scope="external">hierzu auch die
+                    TEI-Richtlinien</xref>). Zu beachten ist, dass die Werte der Attribute <codeph>@when</codeph> etc. gemäß Definition stets Datumsangaben im gregorianischen Kalender widergeben.</p>
+      </section>
   </body>
 </topic>

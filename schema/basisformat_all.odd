@@ -87,7 +87,6 @@
             				<attDef ident="toWhom" mode="delete"/>
             			</attList>
             		</classSpec>
-            	  <classSpec ident="att.calendarSystem" module="tei" mode="delete" type="atts"/>
                 <classSpec ident="att.breaking" module="tei" mode="delete" type="atts"/>
                 <classSpec ident="att.canonical" module="tei" mode="change" type="atts">
                     <!-- includes @ref -->
@@ -549,7 +548,37 @@
                        <attDef ident="extent" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                   			<attDef ident="ref" mode="delete"/>
+                   	<attDef ident="ref" mode="delete"/>
+                       <attDef ident="when" mode="add">
+                           <desc>Gibt einen bestimmten Zeitpunkt an, auf den sich das Datum bezieht.</desc>
+                           <datatype>
+                               <dataRef key="teidata.temporal.w3c"/>
+                           </datatype>
+                       </attDef>
+                       <attDef ident="from" mode="add">
+                           <desc>Gibt den Beginn eines Zeitraums an.</desc>
+                           <datatype>
+                               <dataRef key="teidata.temporal.w3c"/>
+                           </datatype>
+                       </attDef>
+                       <attDef ident="to" mode="add">
+                           <desc>Gibt das Ende eines Zeitraums an.</desc>
+                           <datatype>
+                               <dataRef key="teidata.temporal.w3c"/>
+                           </datatype>
+                       </attDef>
+                       <attDef ident="notBefore" mode="add">
+                           <desc>Gibt den frühestmöglichen Zeitpunkt an, vor dem das Datum nicht liegen kann.</desc>
+                           <datatype>
+                               <dataRef key="teidata.temporal.w3c"/>
+                           </datatype>
+                       </attDef>
+                       <attDef ident="notAfter" mode="add">
+                           <desc>Gibt den spätestmöglichen Zeitpunkt an, nach dem das Datum nicht liegen kann.</desc>
+                           <datatype>
+                               <dataRef key="teidata.temporal.w3c"/>
+                           </datatype>
+                       </attDef>
                    </attList>
                </elementSpec>
                <elementSpec ident="dateline" module="textstructure" mode="change">
