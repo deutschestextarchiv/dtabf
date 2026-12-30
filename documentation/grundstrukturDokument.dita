@@ -8,6 +8,8 @@
       der für das jeweilige Dokument gilt:
     </p>
     <codeblock outputclass="language-xml">&lt;TEI xmlns="http://www.tei-c.org/ns/1.0"&gt;...&lt;/TEI&gt;</codeblock>
+        <p>Seit Version 1.3 kann <b>optional</b> zum einen in <codeph>TEI/@xml:id</codeph> eine Datei-ID notiert (gemäß den <xref href="https://www.w3.org/TR/xml-id/" format="html" scope="external"
+                >Vorgaben des W3C für xml:id</xref>) und zum anderen mit <codeph>TEI/@type="dtabf"</codeph> angegeben werden, dass das TEI-Dokument gemäß dem DTABf kodiert wurde.</p>
     <p>Jedes TEI-Dokument im DTA besteht aus einem Header, der Metadaten zum
       publizierten Text umfasst, und einem Textbereich, der alle Transkriptionen
       mit den zugehörigen Annotationen enthält. Dieser Volltext umfasst dabei nicht

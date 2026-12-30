@@ -1472,21 +1472,24 @@
                    <attList>
                        <attDef ident="n" mode="delete"/>
                        <attDef ident="xml:lang" mode="delete"/>
-                       <attDef ident="rendition" mode="delete"/>
+                       <attDef ident="rendition" mode="change" usage="opt">
+                           <valList type="semi" mode="replace">
+                               <valItem ident="dtaox"><desc>Für das Oxygen XML Author-Framework DTAoX</desc></valItem>
+                           </valList>
+                       </attDef>
                        <attDef ident="facs" mode="delete"/>
                        <attDef ident="version" mode="delete"/>
                        <attDef ident="prev" mode="delete"/>
                        <attDef ident="next" mode="delete"/>
                        <attDef ident="corresp" mode="delete"/>
                        <attDef ident="sameAs" mode="delete"/>
-                       <attDef ident="xml:id" mode="change" usage="opt">
-                           <valList type="closed" mode="replace">
-                               <valItem ident="dtabf"><desc>DTA-Basisformat; notwendig für die Verwendung des DTA-oXygen-Frameworks DTAoX</desc></valItem>
-                           </valList>
-                       </attDef>
                        <attDef ident="rend" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
-                       <attDef ident="type" mode="delete"/>
+                       <attDef ident="type" mode="change" usage="opt">
+                           <valList type="closed" mode="replace">
+                               <valItem ident="dtabf"><desc>Dieses TEI-Dokument ist gemäß dem DTABf kodiert</desc></valItem>
+                           </valList>
+                       </attDef>
                    </attList>
                </elementSpec>
                <elementSpec ident="term" module="core" mode="change">
@@ -2045,10 +2048,13 @@
                                <valItem ident="DTADirName"/>
                                <valItem ident="PIDCMDI"/>
                                <valItem ident="shelfmark"/>
-                           		 <valItem ident="PPN"/>
-                           		 <valItem ident="DOI"/>
+                               <valItem ident="PPN"/>
+                           	<valItem ident="DOI"/>
                            	<valItem ident="VD"/>
                            	<valItem ident="URLIIIF"/>
+                               <valItem ident="Handle"/>
+                               <valItem ident="ISBN"/>
+                               <valItem ident="ISSN"/>
                            </valList>
                        </attDef>
                        <attDef ident="xml:id" mode="delete"/>
