@@ -24,6 +24,20 @@
   &lt;/licence&gt;
 &lt;/availability&gt;</codeblock>
     </example>
+      <p>Bei Bedarf kann in <codeph>availability/licence/p</codeph> auch die gewünschte Urhebernennung im Sinne z.B. einer CC BY-Lizenz
+      notiert werden. Das geschieht in einem Kind-Element <codeph>bibl</codeph>:</p>
+      <example>
+          <codeblock outputclass="language-xml">&lt;availability&gt;
+              &lt;licence target="http://creativecommons.org/licenses/by/4.0/deed.de"&gt;
+              &lt;p&gt;Namensnennung 4.0 International (CC BY 4.0).
+                &lt;bibl&gt;
+                  Abel, Heinrich Kaspar: Wohlerfahrner Leib-Medicus der Studenten. Leipzig, 1699. 
+                  In: Deutsches Textarchiv (http://www.deutschestextarchiv.de/abel_leibmedicus_1699).
+                &lt;/bibl&gt;
+              &lt;/p&gt;
+              &lt;/licence&gt;
+              &lt;/availability&gt;</codeblock>          
+      </example>
 <section><title>Mehrere Lizenzangaben im teiHeader</title>
     <p>In den <codeph>&lt;availability&gt;</codeph>-Elementen des <i>Publication Statements</i> werden sowohl die Lizenzen sämtlicher 
       Bild- und Textvorlagen der DTA-Publikation als auch die Lizenz der DTA-Textedition selbst angegeben.
