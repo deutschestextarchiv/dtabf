@@ -54,6 +54,8 @@
         bibliographische Angaben hinzuweisen. Mithilfe eines darunter geordneten <codeph>&lt;ref&gt;</codeph>-Elements
         kann auf eine externe (ausführlichere) Literaturangabe verwiesen werden. Die Verwendung von <codeph>&lt;bibl&gt;</codeph> und untergeornetem <codeph>&lt;ref&gt;</codeph> im Fließtext ist optional (Level 3).
       </p>
+            <p>Die TEI-Richtlinien erlauben seit der Version 4.9.0 auch die Verwendung des Attributs <codeph>@ref</codeph> in <codeph>bibl</codeph>. Mit der Version 1.3 führt daher auch das DTABf
+                diese Möglichkeit ein und empfiehlt in Zukunft diese anstelle der Lösung mit dem Kindelement <codeph>ref/@target</codeph> zu verwenden.</p>
         <fig>
           <image href="img/sandrartBiblRef.jpg" scale="60"/>
           <codeblock outputclass="language-xml">&lt;p>[...] weil man beym Homerus in &#x017F;einen 
