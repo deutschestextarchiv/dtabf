@@ -549,7 +549,7 @@
                        <attDef ident="sameAs" mode="delete"/>
                        <attDef ident="cert" mode="delete"/>
                    	<attDef ident="ref" mode="delete"/>
-                       <attDef ident="when" mode="add">
+                       <attDef ident="when" mode="replace">
                            <desc>Gibt einen bestimmten Zeitpunkt an, auf den sich das Datum bezieht.</desc>
                            <datatype>
                                <dataRef key="teidata.temporal.w3c"/>
@@ -802,7 +802,7 @@
                </elementSpec>
                <elementSpec ident="formula" module="figures" mode="change">
                    <attList>
-                       <attDef ident="notation" mode="change" usage="opt">
+                       <attDef ident="notation" mode="replace" usage="opt">
                            <valList type="closed" mode="replace">
                                <valItem ident="TeX"><desc>TeX-Notation</desc></valItem>
                                <valItem ident="MathML"><desc>MathML-Notation</desc></valItem>
